@@ -1,4 +1,20 @@
-
-# Local and personal files
-gateway/daily_bonus_state.json
-resume.pdf
+.env
+__pycache__/
+*.pyc
+*.pyo
+*.onnx
+*.pkl
+*.joblib
+*.pt
+*.pth
+*.h5
+.agent/
+/models/
+wandb/
+*.log
+.DS_Store
+node_modules/
+firebase*credentials.json
+serviceAccountKey.json
+venv/
+datasets/
